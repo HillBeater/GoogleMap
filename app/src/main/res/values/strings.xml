@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GoogleMap</string>
+    <string name="map_type">Map type</string>
+    <string name="default_value">Default</string>
+    <string name="satellite">Satellite</string>
+    <string name="terrain">Terrain</string>
+</resources>
